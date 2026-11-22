@@ -2,7 +2,7 @@
 // allocation-exception.hpp
 // 0-bit-games-shared-foundation-lua-cpp
 //
-// Created by Kristian Trenskow on 2025/11/16
+// Created by Kristian Trenskow on 2026/11/15
 // See license in LICENSE.
 //
 
